@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 ## [Unreleased]
 
+## [5.2.0] - 2026-04-18
+
+### Changed
+- Upgraded Mastodon from v4.5.3 to v4.5.9
+- Includes security fix for insufficient verification of email addresses (GHSA-5r37-qpwq-2jhh)
+- Updated all service images: web, streaming, sidekiq workers
+
 ## [5.1.2] - 2025-12-14
 
 ### Changed
